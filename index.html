@@ -420,6 +420,14 @@ header{box-shadow:none!important;border-bottom:1px solid var(--c194-line)}
 .work194 .table194 th,.work194 .table194 td{display:table-cell!important}.work194 .table194 tr{display:table-row!important}.work194 .tablewrap194 .table194{min-width:620px}.work194 .tablewrap194{overscroll-behavior-inline:contain}.work194 .tablewrap194:before{content:'표는 좁은 화면에서 좌우로 넘겨 확인하세요';display:block;font-size:12px;color:#536975;padding:6px 0}.work194 .tablewrap194 .table194 td:first-child{white-space:normal}
 
 /* Same clinical workspace palette. The ink rail distinguishes the masked paper from editable records. */
+#moduleTabs.tabs { background:#fff; }
+#moduleTabs .tab-btn {
+  appearance:none; background:#fff; color:#38515e; box-shadow:none;
+  border:0; border-bottom:3px solid transparent;
+}
+#moduleTabs .tab-btn:hover,#moduleTabs .tab-btn.active { color:#166b74; }
+#moduleTabs .tab-btn.active { border-bottom-color:#166b74; }
+#moduleTabs .tab-btn:focus-visible { outline:2px solid #166b74; outline-offset:-4px; }
 .legacy-work196 { padding: clamp(12px, 2.5vw, 28px); max-width: 1260px; margin-inline:auto; }
 .legacy-work196 .legacy-head196 { margin:0 0 18px; }
 .legacy-work196 .card.panel194,.legacy-work196 .goal-card { margin:0 0 16px; padding:clamp(14px,2vw,24px); border:1px solid #d6e3e5; border-radius:12px; background:#fff; box-shadow:none; }
